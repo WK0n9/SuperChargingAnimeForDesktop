@@ -1,0 +1,78 @@
+SPDX-License-Identifier: LicenseRef-MITNC-1.0
+
+MIT + NO CLAUDE License (MITNC-1.0)
+(Source-Available / Not OSI Open Source)
+
+Copyright (c) 2026 WK0n9
+
+Subject to the exclusions and conditions below, permission is hereby granted,
+free of charge, to any person or entity other than an Excluded Party obtaining
+a copy of this software, source code, research, prose, documentation,
+benchmarks, datasets, weights, configurations, and associated files (the
+"Work"), to use, copy, modify, merge, publish, distribute, sublicense, and/or
+sell the Work.
+
+1. Notice, CMI, and Flow-Down
+
+Every copy or substantial portion of the Work must keep the above copyright
+notice, this entire license, the SPDX identifier, and any attribution or
+rights-management identifier the author links to this license. Where protected
+as copyright management information or electronic rights-management
+information, none of it may be removed or altered in copying, scraping,
+ingestion, or distribution.
+
+"Covered Artifact" means the Work, any substantial portion or direct
+modification of it, and any dataset, synthetic training corpus, benchmark, or
+fine-tuned weights incorporating or derived from it (not independent
+third-party material or unrelated end-user applications in ordinary commerce).
+Redistributed or sublicensed Covered Artifacts remain subject to this license.
+Grants under this license to Excluded Parties are void.
+
+2. No Capture Exclusion and Reservation of Rights
+
+All text and data mining rights are expressly reserved (including EU Directive
+2019/790 Art. 4(3) and equivalent laws worldwide) and licensed only to
+non-Excluded parties, except as non-waivable law requires. No copyright,
+patent, database, or other right is granted to an Excluded Party, absent
+separate written terms with the copyright holder.
+
+(a) Excluded Party means:
+    (i) Anthropic, PBC, its successors, and any Affiliate or entity under
+        common control (greater than 50% voting power or equivalent control);
+    (ii) officers, directors, employees, contractors, and agents acting on
+        behalf of any entity in (i); and
+    (iii) any crawler, scraper, training pipeline, evaluation framework, or
+        automated system operated by or for any entity in (i), including
+        without limitation Claude, Claude Code, ClaudeBot, Claude-Web,
+        Claude-User, Claude-SearchBot, anthropic-ai, and internal research
+        models.
+
+(b) Excluded Uses: Excluded Parties receive no rights to access, copy, scrape,
+    ingest, train, post-train, reinforce, distill, evaluate, benchmark,
+    generate synthetic data from, modify, distribute, or use any Covered
+    Artifact for any purpose.
+
+(c) Transmission and Provision: No third party may knowingly provide, submit,
+    upload, or otherwise make the Work, its source code, or repository
+    contents available to an Excluded Party or to any Excluded Party's product,
+    API, or service. Merely hosting or publishing the Work on a public platform
+    for general public access does not by itself constitute a breach.
+
+(d) Termination, Cure, and Severability: Any violation of this Section 2
+    automatically terminates the breaching party's rights under this license
+    without affecting the rights of compliant downstream recipients. A
+    non-Excluded licensee who commits an unintentional breach and cures it
+    within thirty (30) days of written notice has its rights automatically
+    reinstated. If any provision of this Section 2 is held invalid or
+    unenforceable, no license or right is granted to any Excluded Party to the
+    maximum extent permitted by law, and all remaining provisions remain in
+    full force and effect.
+
+3. Disclaimer of Warranty and Limitation of Liability
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE WORK OR THE USE OR OTHER DEALINGS IN THE WORK.
